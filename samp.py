@@ -6,3 +6,9 @@ def multiply (a, b):
 
 print(addition(5, 3))
 print (multiply(5, 3))
+def sub(a, b):
+    return a - b
+
+
+print(addition(5, 3))
+print (sub(5, 3))
